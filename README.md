@@ -3,7 +3,7 @@
 Welcome to the source code for my professional portfolio website. This portfolio showcases my journey, skills, and projects as a **Robotics Trainer**, **Product Developer**, and **Software Engineer**.
 
 ## 🌐 Live Website
-*(Add your live URL here, e.g., https://akashkumar.dev)*
+[https://akashportfolios.netlify.app/](https://akashportfolios.netlify.app/)
 
 ## 💡 About This Portfolio
 
@@ -23,6 +23,7 @@ It is designed to be highly responsive, accessible, and fast-loading, with a cle
 - **Vanilla JavaScript (ES6)**: Dynamic project filtering, scroll-spy navigation, GitHub API integration, and contact form handling.
 - **FontAwesome**: Scalable vector icons.
 - **FormSubmit**: Backend-less contact form functionality.
+- **Netlify**: Hosting and Deployment.
 
 ## ✨ Key Features
 
@@ -31,6 +32,7 @@ It is designed to be highly responsive, accessible, and fast-loading, with a cle
 - **Scroll Animations**: Elements fade and slide into view as the user scrolls down the page.
 - **Fully Responsive**: Optimized for Desktop, Tablet, and Mobile viewing.
 - **Contact Form**: Direct email messaging integrated.
+- **Resume Download**: Easily access my updated resume.
 
 ## 🚀 Running Locally
 
