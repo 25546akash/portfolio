@@ -6,86 +6,16 @@
     <title>Case Study: AI-Powered Smart Home | Akash Kumar</title>
     <meta name="description" content="Technical case study of the AI-Powered Smart Home Automation System by Akash Kumar.">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .case-study-hero {
-            padding: 120px 24px 60px;
-            text-align: center;
-            background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg) 100%);
-            border-bottom: 1px solid var(--border);
-        }
-        .case-study-hero h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            margin-bottom: 20px;
-        }
-        .case-study-hero p {
-            font-size: 1.2rem;
-            color: var(--text-muted);
-            max-width: 800px;
-            margin: 0 auto 30px;
-        }
-        .cs-content {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 60px 24px;
-        }
-        .cs-section {
-            margin-bottom: 60px;
-            background: var(--card);
-            padding: 40px;
-            border-radius: 20px;
-            border: 1px solid var(--border);
-        }
-        .cs-section h2 {
-            color: var(--accent);
-            margin-bottom: 20px;
-            font-size: 1.8rem;
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .cs-section p, .cs-section li {
-            font-size: 1.1rem;
-            line-height: 1.8;
-            color: var(--text-muted);
-            margin-bottom: 16px;
-        }
-        .cs-section ul {
-            padding-left: 20px;
-        }
-        .cs-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 30px;
-        }
-        @media(max-width: 768px) {
-            .cs-grid {
-                grid-template-columns: 1fr;
-            }
-            .cs-section {
-                padding: 24px;
-            }
-        }
-        .arch-diagram {
-            width: 100%;
-            height: 300px;
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px dashed var(--accent);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            margin-bottom: 24px;
-        }
-    </style>
 </head>
 <body>
 
 <header id="header">
-    <nav class="navbar">
-        <div class="logo"><a href="index.html">Akash<span>.</span></a></div>
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="logo"><a href="index.html#home">Akash<span>.</span></a></div>
         <ul class="nav-links">
             <li><a href="index.html#home">Home</a></li>
             <li><a href="index.html#skills">Skills</a></li>
@@ -93,79 +23,79 @@
             <li><a href="index.html#github">GitHub</a></li>
             <li><a href="index.html#contact">Contact</a></li>
         </ul>
-        <div class="mobile-menu-btn"><i class="fas fa-bars"></i></div>
+        <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
     </nav>
 </header>
 
 <main>
     <section class="case-study-hero">
         <h1>AI-Powered Smart Home System</h1>
-        <p>An intelligent IoT automation ecosystem processing natural language commands via Google Gemini, managed by a highly scalable Flask & MQTT backend architecture.</p>
-        <div style="display: flex; gap: 16px; justify-content: center;">
-            <a href="https://github.com/25546akash/AI_Smart_Home" target="_blank" class="btn outline"><i class="fab fa-github"></i> View Repository</a>
+        <p>An intelligent IoT automation ecosystem processing natural language commands via Google Gemini, managed by a scalable Flask and MQTT backend architecture.</p>
+        <div class="cs-hero-actions">
+            <a href="https://github.com/25546akash/AI_Smart_Home" target="_blank" rel="noopener noreferrer" class="btn outline"><i class="fab fa-github" aria-hidden="true"></i> View Repository</a>
+            <a href="index.html#projects" class="btn primary"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Projects</a>
         </div>
     </section>
 
     <div class="cs-content">
         <div class="cs-grid">
-            <div class="cs-section">
-                <h2><i class="fas fa-bullseye"></i> Problem Statement</h2>
+            <section class="cs-section glass-card">
+                <h2><i class="fas fa-bullseye" aria-hidden="true"></i> Problem Statement</h2>
                 <p>Traditional smart home systems rely heavily on rigid command structures or button-based interfaces. They struggle to parse contextual intent, particularly in multi-lingual or mixed-language (Hinglish) environments.</p>
-            </div>
-            <div class="cs-section">
-                <h2><i class="fas fa-rocket"></i> Objectives</h2>
+            </section>
+            <section class="cs-section glass-card">
+                <h2><i class="fas fa-rocket" aria-hidden="true"></i> Objectives</h2>
                 <ul>
                     <li>Develop a flexible natural language interface.</li>
                     <li>Ensure sub-second latency for device state changes.</li>
-                    <li>Establish a secure, decoupled communication layer between the edge hardware and the cloud backend.</li>
+                    <li>Establish a secure, decoupled communication layer between edge hardware and the cloud backend.</li>
                 </ul>
-            </div>
+            </section>
         </div>
 
-        <div class="cs-section">
-            <h2><i class="fas fa-sitemap"></i> System Architecture</h2>
-            <div class="arch-diagram">
-                [ Architecture Diagram / Flowchart Placeholder ]
+        <section class="cs-section glass-card">
+            <h2><i class="fas fa-sitemap" aria-hidden="true"></i> System Architecture</h2>
+            <div class="arch-diagram" role="img" aria-label="Architecture diagram placeholder">
+                Architecture diagram / flowchart placeholder
             </div>
             <h3>Hardware Architecture</h3>
-            <p>At the edge, an ESP32 microcontroller acts as the central IoT hub, executing firmware written in C++. It maintains a persistent WebSocket connection to the MQTT broker, listening for topics related to device states (e.g., relays, lights).</p>
-            
+            <p>At the edge, an ESP32 microcontroller acts as the central IoT hub, executing firmware written in C++. It maintains a persistent connection to the MQTT broker, listening for topics related to device states (e.g., relays, lights).</p>
             <h3>Software Architecture</h3>
             <p>The backend is a RESTful API built with Flask (Python). It acts as the orchestrator—receiving user input, interfacing with the AI model for intent parsing, and publishing the resulting JSON payload to the MQTT broker (HiveMQ).</p>
-        </div>
+        </section>
 
-        <div class="cs-section">
-            <h2><i class="fas fa-layer-group"></i> Technology Stack</h2>
-            <ul style="list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px;">
-                <li style="background: rgba(34, 211, 238, 0.1); padding: 8px 16px; border-radius: 99px; color: var(--accent); font-size: 0.9rem; border: 1px solid rgba(34, 211, 238, 0.2); margin: 0;">Python / Flask</li>
-                <li style="background: rgba(34, 211, 238, 0.1); padding: 8px 16px; border-radius: 99px; color: var(--accent); font-size: 0.9rem; border: 1px solid rgba(34, 211, 238, 0.2); margin: 0;">ESP32 (C++)</li>
-                <li style="background: rgba(34, 211, 238, 0.1); padding: 8px 16px; border-radius: 99px; color: var(--accent); font-size: 0.9rem; border: 1px solid rgba(34, 211, 238, 0.2); margin: 0;">MQTT (HiveMQ)</li>
-                <li style="background: rgba(34, 211, 238, 0.1); padding: 8px 16px; border-radius: 99px; color: var(--accent); font-size: 0.9rem; border: 1px solid rgba(34, 211, 238, 0.2); margin: 0;">Google Gemini API</li>
+        <section class="cs-section glass-card">
+            <h2><i class="fas fa-layer-group" aria-hidden="true"></i> Technology Stack</h2>
+            <ul class="cs-tech-list">
+                <li><span class="tech-badge">Python / Flask</span></li>
+                <li><span class="tech-badge">ESP32 (C++)</span></li>
+                <li><span class="tech-badge">MQTT (HiveMQ)</span></li>
+                <li><span class="tech-badge">Google Gemini API</span></li>
             </ul>
-        </div>
+        </section>
 
-        <div class="cs-section">
-            <h2><i class="fas fa-project-diagram"></i> Communication Flow & AI Workflow</h2>
-            <p><strong>1. Input:</strong> User submits a natural language command (e.g., "Bhaiya, hall ki light band kardo").</p>
+        <section class="cs-section glass-card">
+            <h2><i class="fas fa-project-diagram" aria-hidden="true"></i> Communication Flow &amp; AI Workflow</h2>
+            <p><strong>1. Input:</strong> User submits a natural language command (e.g., &ldquo;Bhaiya, hall ki light band kardo&rdquo;).</p>
             <p><strong>2. AI Processing:</strong> The Flask backend forwards the string to the Google Gemini API with a strict system prompt constraint to return only a standardized JSON state object representing the user's intent.</p>
             <p><strong>3. Message Brokering:</strong> The Flask app parses the JSON and publishes the explicit command to a secure MQTT topic via HiveMQ.</p>
             <p><strong>4. Edge Execution:</strong> The ESP32, subscribed to the topic, receives the payload in near real-time, toggles the corresponding GPIO pins, and publishes an acknowledgment back to the server.</p>
-        </div>
+        </section>
 
         <div class="cs-grid">
-            <div class="cs-section">
-                <h2><i class="fas fa-exclamation-triangle"></i> Challenges & Solutions</h2>
-                <p><strong>Latency in AI processing:</strong> Standard LLM responses are slow. <br><em>Solution:</em> Enforced strict schema generation and temperature controls on the Gemini API to reduce generation time by 60%.</p>
-                <p><strong>Connection Drops:</strong> ESP32 disconnecting from WiFi/MQTT. <br><em>Solution:</em> Implemented a robust reconnect loop in the firmware with exponential backoff.</p>
-            </div>
-            <div class="cs-section">
-                <h2><i class="fas fa-forward"></i> Future Improvements</h2>
+            <section class="cs-section glass-card">
+                <h2><i class="fas fa-exclamation-triangle" aria-hidden="true"></i> Challenges &amp; Solutions</h2>
+                <p><strong>Latency in AI processing:</strong> Standard LLM responses are slow.<br><em>Solution:</em> Enforced strict schema generation and temperature controls on the Gemini API to reduce generation time.</p>
+                <p><strong>Connection drops:</strong> ESP32 disconnecting from Wi-Fi/MQTT.<br><em>Solution:</em> Implemented a reconnect loop in the firmware with exponential backoff.</p>
+            </section>
+            <section class="cs-section glass-card">
+                <h2><i class="fas fa-forward" aria-hidden="true"></i> Future Improvements</h2>
                 <ul>
                     <li>Migrate from HTTP REST to WebSockets for the frontend-backend link.</li>
-                    <li>Implement Local LLM processing (Edge AI) to reduce cloud dependency.</li>
-                    <li>Add physical sensor arrays (Temperature, Motion) for automated trigger conditions.</li>
+                    <li>Implement local LLM processing (edge AI) to reduce cloud dependency.</li>
+                    <li>Add physical sensor arrays (temperature, motion) for automated trigger conditions.</li>
                 </ul>
-            </div>
+            </section>
         </div>
     </div>
 </main>
@@ -173,19 +103,10 @@
 <footer>
     <div class="footer-content">
         <div class="footer-logo">Akash<span>.</span></div>
-        <p>© 2026 Akash Kumar. All Rights Reserved.</p>
+        <p class="copyright">© 2026 Akash Kumar. All Rights Reserved.</p>
     </div>
 </footer>
 
-<script>
-    // Simple mobile menu
-    const mobileBtn = document.querySelector('.mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
-    if (mobileBtn && navLinks) {
-        mobileBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
-    }
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>

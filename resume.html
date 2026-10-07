@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Akash Kumar | Resume</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Resume of Akash Kumar — MCA graduate with software development, database, cloud, web, networking, AI, IoT, and embedded systems experience.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --text-main: #1f2937;
@@ -14,13 +15,9 @@
             --bg-page: #f9fafb;
             --bg-sheet: #ffffff;
         }
-        
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-page);
@@ -67,17 +64,11 @@
             font-weight: 500;
         }
 
-        .contact-info a:hover {
-            text-decoration: underline;
-        }
+        .contact-info a:hover { text-decoration: underline; }
 
-        .contact-info span.separator {
-            color: var(--border);
-        }
+        .contact-info .separator { color: var(--border); }
 
-        section {
-            margin-bottom: 25px;
-        }
+        section { margin-bottom: 25px; }
 
         .section-title {
             font-size: 1.2rem;
@@ -96,9 +87,7 @@
             margin-bottom: 10px;
         }
 
-        ul {
-            list-style-type: none;
-        }
+        ul { list-style-type: none; }
 
         .bullets li {
             position: relative;
@@ -116,17 +105,18 @@
             font-weight: bold;
         }
 
+        .resume-item + .resume-item { margin-top: 10px; }
+
         .item-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
             margin-bottom: 5px;
+            flex-wrap: wrap;
+            gap: 0.5rem;
         }
 
-        .item-title {
-            font-weight: 700;
-            font-size: 1.05rem;
-        }
+        .item-title { font-weight: 700; font-size: 1.05rem; }
 
         .item-subtitle {
             font-weight: 500;
@@ -154,7 +144,6 @@
 
         .project-links {
             font-size: 0.9rem;
-            font-style: italic;
             margin-top: 5px;
             margin-bottom: 15px;
         }
@@ -164,16 +153,10 @@
             text-decoration: none;
         }
 
-        .project-links a:hover {
-            text-decoration: underline;
-        }
+        .project-links a:hover { text-decoration: underline; }
 
-        /* Print optimization */
         @media print {
-            body {
-                background: none;
-                padding: 0;
-            }
+            body { background: none; padding: 0; }
             .resume-container {
                 box-shadow: none;
                 padding: 0;
@@ -193,45 +176,34 @@
             <span class="separator">|</span>
             <span>+91-9661409374</span>
             <span class="separator">|</span>
-            <a href="https://github.com/akash-kumar" target="_blank">GitHub</a>
+            <a href="https://github.com/25546akash" target="_blank" rel="noopener noreferrer">GitHub</a>
             <span class="separator">|</span>
-            <a href="#" target="_blank">Portfolio</a>
+            <a href="index.html">Portfolio</a>
         </div>
     </header>
 
     <section>
         <h2 class="section-title">Professional Summary</h2>
-        <p>Software Engineering candidate specializing in Backend Development, Full-Stack Architecture, and AI-integrated IoT systems. Experienced in engineering scalable web applications and intelligent hardware ecosystems using Python, Flask, ESP32, and Google Gemini API. Proven ability to architect REST APIs, deploy on AWS/Linux cloud infrastructure, and deliver robust software solutions that solve complex real-world problems.</p>
+        <p>MCA graduate with a Computer Science and software development foundation, including working knowledge of SQL and relational databases, foundational AWS cloud concepts (EC2, IAM, VPC), web development with HTML, CSS, and JavaScript, and networking fundamentals. Programming experience in Java, C++, Python, and JavaScript, with backend exposure through Flask and REST APIs. Complementary hands-on project work in AI, IoT, robotics, and embedded systems (Arduino, ESP32, Google Gemini API). Comfortable contributing across software-oriented and hardware-integrated technology projects.</p>
     </section>
 
     <section>
         <h2 class="section-title">Technical Skills</h2>
         <ul class="skills-list">
-            <li><strong>Languages:</strong> C++, C, Python, JavaScript (ES6), Java, SQL</li>
-            <li><strong>Web & Backend:</strong> Flask, RESTful APIs, HTML5, CSS3, MySQL</li>
-            <li><strong>IoT & AI:</strong> ESP32, Arduino IDE, MQTT (HiveMQ), Google Gemini API, Artificial Intelligence</li>
-            <li><strong>Tools & Infrastructure:</strong> Git, GitHub, AWS (EC2, IAM, VPC), Linux, Netlify, Cloud Computing</li>
+            <li><strong>Database:</strong> SQL, MySQL, Database Design, CRUD Operations</li>
+            <li><strong>Cloud (foundational):</strong> AWS (EC2, IAM, VPC), Linux, Cloud Fundamentals</li>
+            <li><strong>Languages:</strong> Java, C++, Python, C, JavaScript, SQL</li>
+            <li><strong>Web &amp; Backend:</strong> HTML5, CSS3, JavaScript, Flask, REST APIs, Netlify</li>
+            <li><strong>Networking:</strong> TCP/IP, Routing, Switching, Cisco Packet Tracer, CCNA training</li>
+            <li><strong>AI:</strong> Google Gemini API, AI Voice Assistance, NLP (project-based)</li>
+            <li><strong>IoT &amp; Embedded:</strong> ESP32, ESP8266, Arduino, MQTT (HiveMQ), Embedded C/C++, Sensors</li>
+            <li><strong>Robotics:</strong> Prototype development, motors, relay modules (professional training role)</li>
+            <li><strong>Tools:</strong> Git, GitHub, Arduino IDE, VS Code</li>
         </ul>
     </section>
 
     <section>
-        <h2 class="section-title">Projects</h2>
-        
-        <div class="resume-item">
-            <div class="item-header">
-                <span class="item-title">AI-Powered Smart Home Automation System</span>
-            </div>
-            <div class="item-subtitle">Python, C++, Flask, ESP32, MQTT (HiveMQ), Google Gemini API</div>
-            <ul class="bullets">
-                <li><strong>Architected</strong> an end-to-end IoT ecosystem utilizing ESP32 microcontrollers and a centralized Flask web dashboard, enabling real-time appliance control across desktop and mobile.</li>
-                <li><strong>Integrated</strong> the Google Gemini API to process natural language voice commands in English, Hindi, and Hinglish, significantly improving user accessibility and interaction.</li>
-                <li><strong>Implemented</strong> a hybrid processing model that executes routine commands locally for near-zero latency while dynamically routing complex conversational requests to cloud-based AI.</li>
-                <li><strong>Engineered</strong> a robust publisher-subscriber communication layer using MQTT (HiveMQ) to instantly synchronize appliance states between physical push buttons and the web interface.</li>
-            </ul>
-            <div class="project-links">
-                Source Code: <a href="#">GitHub</a> | Live Demo: <a href="#">Demo Link</a>
-            </div>
-        </div>
+        <h2 class="section-title">Software Projects</h2>
 
         <div class="resume-item">
             <div class="item-header">
@@ -239,55 +211,91 @@
             </div>
             <div class="item-subtitle">HTML5, CSS3, JavaScript (ES6)</div>
             <ul class="bullets">
-                <li><strong>Engineered</strong> a pixel-perfect, fully responsive frontend application replicating Spotify's core interface and user experience.</li>
-                <li><strong>Developed</strong> interactive media controls, seamless playlist navigation, and dynamic queue management utilizing vanilla JavaScript without relying on external frameworks.</li>
-                <li><strong>Optimized</strong> rendering and layout responsiveness to ensure complete UI consistency across desktop, tablet, and mobile devices.</li>
+                <li>Built a responsive frontend replicating core Spotify UI patterns with vanilla JavaScript.</li>
+                <li>Implemented interactive playback controls, playlist navigation, and layout consistency across devices.</li>
             </ul>
-            <div class="project-links">
-                Source Code: <a href="#">GitHub</a> | Live Demo: <a href="#">Demo Link</a>
-            </div>
+            <p class="project-links">
+                Live Demo: <a href="https://spotifiycloned.netlify.app/" target="_blank" rel="noopener noreferrer">spotifiycloned.netlify.app</a>
+                · Source: <a href="https://github.com/25546akash" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
         </div>
 
         <div class="resume-item">
             <div class="item-header">
                 <span class="item-title">Restaurant Management System</span>
             </div>
-            <div class="item-subtitle">Visual Basic 6.0, SQL Server</div>
+            <div class="item-subtitle">Visual Basic 6.0, SQL</div>
             <ul class="bullets">
-                <li><strong>Led</strong> a four-member engineering team to design and develop a database-backed desktop application tailored for restaurant operations.</li>
-                <li><strong>Designed</strong> relational SQL database schemas and implemented comprehensive CRUD functionality to handle vast daily operational data.</li>
-                <li><strong>Automated</strong> inventory management and dynamic billing generation, improving overall operational efficiency by reducing manual data entry overhead.</li>
+                <li>Designed SQL database schema and CRUD workflows for restaurant inventory and operations (2024).</li>
+                <li>Worked with a four-member team on database-backed restaurant operations focused on data integrity and transactional processing.</li>
+            </ul>
+        </div>
+
+        <div class="resume-item">
+            <div class="item-header">
+                <span class="item-title">College Life Management System</span>
+            </div>
+            <div class="item-subtitle">Software, Database</div>
+            <ul class="bullets">
+                <li>Academic software project for managing college-related information and activities.</li>
             </ul>
         </div>
     </section>
 
     <section>
-        <h2 class="section-title">Internship</h2>
+        <h2 class="section-title">IoT, AI &amp; Robotics Projects</h2>
+
+        <div class="resume-item">
+            <div class="item-header">
+                <span class="item-title">AI-Powered Smart Home Automation System</span>
+            </div>
+            <div class="item-subtitle">Python, Flask, ESP32, MQTT (HiveMQ), Google Gemini API</div>
+            <ul class="bullets">
+                <li>Built an IoT automation flow with ESP32 edge control, Flask REST API, and MQTT state synchronization.</li>
+                <li>Integrated Google Gemini API for natural language commands in English, Hindi, and Hinglish.</li>
+            </ul>
+            <p class="project-links">
+                Source: <a href="https://github.com/25546akash/AI_Smart_Home" target="_blank" rel="noopener noreferrer">github.com/25546akash/AI_Smart_Home</a>
+                · Case Study: <a href="ai-case-study.html">Portfolio case study</a>
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="resume-item">
+            <div class="item-header">
+                <span class="item-title">Robotics Trainer cum Product Developer</span>
+                <span class="item-date">May 2026 – Present</span>
+            </div>
+            <div class="item-subtitle">Ankuram Robo Private Limited</div>
+            <ul class="bullets">
+                <li>Develop and test robotics and IoT prototypes using Arduino, ESP32, and embedded C/C++.</li>
+                <li>Deliver practical training in robotics, IoT, AI, and related technology topics.</li>
+            </ul>
+        </div>
+
         <div class="resume-item">
             <div class="item-header">
                 <span class="item-title">DevOps Trainee</span>
-                <span class="item-date">2025</span>
+                <span class="item-date">2026</span>
             </div>
             <div class="item-subtitle">Orbique Technologies</div>
             <ul class="bullets">
-                <li><strong>Managed</strong> AWS cloud services including EC2, IAM, and VPC to establish secure, scalable infrastructure environments.</li>
-                <li><strong>Administered</strong> Linux-based systems and applied cloud deployment fundamentals to streamline continuous integration workflows.</li>
-                <li><strong>Gained</strong> extensive hands-on exposure to DevOps principles, networking, and modern cloud infrastructure architectures.</li>
+                <li>Gained foundational exposure to AWS (EC2, IAM, VPC) and Linux administration.</li>
+                <li>Learned cloud deployment and DevOps workflow concepts through structured training.</li>
             </ul>
         </div>
-    </section>
 
-    <section>
-        <h2 class="section-title">Training</h2>
         <div class="resume-item">
             <div class="item-header">
                 <span class="item-title">Data Center Training</span>
-                <span class="item-date">Jan 2025 – Mar 2025</span>
+                <span class="item-date">Jan – Mar 2025</span>
             </div>
             <div class="item-subtitle">Wipro WILP</div>
             <ul class="bullets">
-                <li><strong>Practiced</strong> advanced routing, switching, and network configuration utilizing Cisco Packet Tracer for simulated environments.</li>
-                <li><strong>Documented</strong> and version-controlled all configurations within a dedicated GitHub repository (Network Routing Project).</li>
+                <li>Practiced routing, switching, and network configuration with Cisco Packet Tracer.</li>
             </ul>
         </div>
     </section>
@@ -299,33 +307,26 @@
                 <span class="item-title">Master of Computer Applications (MCA)</span>
                 <span class="item-date">2024 – 2026</span>
             </div>
-            <div class="item-subtitle">Noida Institute of Engineering & Technology, Greater Noida</div>
-            <ul class="bullets">
-                <li><strong>Marks:</strong> 81%</li>
-            </ul>
+            <div class="item-subtitle">Noida Institute of Engineering &amp; Technology, Greater Noida — 81%</div>
         </div>
-        <div class="resume-item" style="margin-top: 10px;">
+        <div class="resume-item">
             <div class="item-header">
                 <span class="item-title">Bachelor of Computer Applications (BCA)</span>
                 <span class="item-date">2021 – 2024</span>
             </div>
-            <div class="item-subtitle">Arcade Business College, Patna</div>
-            <ul class="bullets">
-                <li><strong>Marks:</strong> 72.75%</li>
-            </ul>
+            <div class="item-subtitle">Arcade Business College, Patna — 72.75%</div>
         </div>
     </section>
 
     <section>
         <h2 class="section-title">Certifications</h2>
         <ul class="bullets">
-            <li><strong>Programming:</strong> Java, C++ (Spoken Tutorial Project at IIT Bombay)</li>
-            <li><strong>Web Development:</strong> HTML (IIT Bombay), HTML5-The Language (Infosys Springboard)</li>
-            <li><strong>Networking & Security:</strong> CCNA (Cisco), Networking Essentials (Cisco), Introduction to Cybersecurity (Cisco)</li>
-            <li><strong>Cloud & Specialized:</strong> Salesforce Developer (LearNowX Consulting), Linux for Beginners (Infosys Springboard)</li>
+            <li><strong>Programming:</strong> Java, C++, HTML (Spoken Tutorial Project, IIT Bombay)</li>
+            <li><strong>Web:</strong> HTML5 — The Language (Infosys Springboard)</li>
+            <li><strong>Networking &amp; Security:</strong> CCNA, Networking Essentials, Intro to Cybersecurity (Cisco Networking Academy)</li>
+            <li><strong>Other:</strong> Salesforce Developer (LearnNowX Consulting), Linux for Beginners (Infosys Springboard)</li>
         </ul>
     </section>
-
 </div>
 
 </body>
